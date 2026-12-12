@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AutoPilih — Temukan Pilihan Terbaik</title>
+  <meta name="description" content="AutoPilih membantu Anda menemukan, membandingkan, dan memilih produk serta tools terbaik dengan panduan yang praktis.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#101827">
+  <link rel="canonical" href="https://YOUR-USERNAME.github.io/autopilih/">
+  <meta property="og:title" content="AutoPilih — Find Better. Choose Smarter.">
+  <meta property="og:description" content="Panduan, rekomendasi, dan perbandingan produk yang membantu keputusan belanja lebih cerdas.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"WebSite",
+    "name":"AutoPilih",
+    "url":"https://YOUR-USERNAME.github.io/autopilih/",
+    "description":"Product recommendations and comparisons."
+  }
+  </script>
+</head>
+<body>
+  <div class="announcement" data-i18n="announcement">Rekomendasi yang lebih cerdas dimulai dari sini.</div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="AutoPilih home"><span class="brand-mark">A</span><span>Auto<span class="brand-accent">Pilih</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    <nav id="mainNav">
+      <a href="#explore" data-i18n="navExplore">Jelajahi</a>
+      <a href="#recommendations" data-i18n="navRecs">Rekomendasi</a>
+      <a href="about.html" data-i18n="navAbout">Tentang</a>
+      <a href="contact.html" data-i18n="navContact">Kontak</a>
+    </nav>
+    <div class="header-actions">
+      <button id="langToggle" class="lang-btn" aria-label="Change language">EN</button>
+      <a class="header-cta" href="#explore" data-i18n="navStart">Mulai memilih</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="pulse"></span><span data-i18n="heroEyebrow">PANDUAN PILIHAN LEBIH CERDAS</span></span>
+        <h1 data-i18n="heroTitle">Temukan yang tepat.<br><span class="gradient-text">Pilih dengan yakin.</span></h1>
+        <p data-i18n="heroText">Panduan praktis, rekomendasi, dan perbandingan untuk membantu Anda memilih produk yang sesuai kebutuhan dan anggaran.</p>
+        <div class="hero-search">
+          <span>⌕</span>
+          <input id="searchInput" type="search" placeholder="Cari produk, kategori, atau kebutuhan..." data-i18n-placeholder="searchPlaceholder">
+          <button id="searchButton" data-i18n="searchButton">Cari</button>
+        </div>
+        <div class="hero-proof"><span>✓</span><span data-i18n="heroProof">Fokus pada kebutuhan, fitur, dan nilai terbaik.</span></div>
+      </div>
+      <div class="hero-art" aria-label="Product selection illustration">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="floating-card card-top"><span class="mini-icon blue">✦</span><div><b data-i18n="smartChoice">Pilihan cerdas</b><small data-i18n="smartChoiceSub">Bandingkan sebelum membeli</small></div></div>
+        <div class="device-card">
+          <div class="device-head"><span></span><span></span><span></span><i>AutoPilih / select</i></div>
+          <div class="device-content"><div class="device-label" data-i18n="matchLabel">YOUR BEST MATCH</div><div class="device-title">Find your fit.</div><div class="device-bars"><i></i><i></i><i></i></div><div class="device-product"><div class="product-placeholder">✧</div><div><b data-i18n="smartCompare">Perbandingan mudah</b><small data-i18n="smartCompareSub">Fitur • Harga • Kebutuhan</small></div><span class="check">✓</span></div></div>
+        </div>
+        <div class="floating-card card-bottom"><span class="mini-icon mint">↗</span><div><b data-i18n="clearGuide">Panduan jelas</b><small data-i18n="clearGuideSub">Lebih yakin mengambil keputusan</small></div></div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <span data-i18n="trustText">Jelajahi pilihan berdasarkan kebutuhan Anda</span>
+      <div><b>TECH</b><b>GAMING</b><b>AI TOOLS</b><b>DAILY GEAR</b></div>
+    </section>
+
+    <section class="section" id="explore">
+      <div class="section-heading"><div><span class="eyebrow" data-i18n="exploreEyebrow">JELAJAHI KATEGORI</span><h2 data-i18n="exploreTitle">Apa yang sedang Anda cari?</h2><p data-i18n="exploreText">Mulai dari kategori yang paling sesuai dengan kebutuhan Anda.</p></div></div>
+      <div class="category-grid" id="categoryGrid"></div>
+    </section>
+
+    <section class="section recommendations" id="recommendations">
+      <div class="section-heading section-heading-row"><div><span class="eyebrow" data-i18n="recEyebrow">PILIHAN EDITOR</span><h2 data-i18n="recTitle">Rekomendasi untuk dipertimbangkan</h2><p data-i18n="recText">Contoh katalog awal. Lengkapi data dan tautan afiliasi sebelum dipublikasikan.</p></div>
+        <select id="categoryFilter" aria-label="Filter category"><option value="all" data-i18n="allCategories">Semua kategori</option></select>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+      <div class="empty-state hidden" id="emptyState" data-i18n="empty">Belum ada produk yang cocok. Coba kata kunci lain.</div>
+    </section>
+
+    <section class="compare-banner">
+      <div><span class="eyebrow" data-i18n="compareEyebrow">BELUM YAKIN?</span><h2 data-i18n="compareTitle">Bandingkan sebelum memutuskan.</h2><p data-i18n="compareText">Pilih produk untuk melihat perbedaan fitur, keunggulan, dan hal yang perlu dipertimbangkan.</p></div>
+      <a href="compare.html" class="button button-light" data-i18n="compareCta">Lihat cara membandingkan <span>→</span></a>
+    </section>
+
+    <section class="section how-section">
+      <div class="section-heading"><span class="eyebrow" data-i18n="howEyebrow">CARA KERJA</span><h2 data-i18n="howTitle">Pilih dengan 3 langkah sederhana</h2></div>
+      <div class="steps-grid">
+        <article class="step"><span>01</span><div class="step-icon">⌕</div><h3 data-i18n="step1Title">Temukan kebutuhan</h3><p data-i18n="step1Text">Cari kategori atau produk sesuai kebutuhan dan anggaran Anda.</p></article>
+        <article class="step"><span>02</span><div class="step-icon">⇄</div><h3 data-i18n="step2Title">Bandingkan pilihan</h3><p data-i18n="step2Text">Perhatikan fitur, kecocokan, kelebihan, dan kekurangannya.</p></article>
+        <article class="step"><span>03</span><div class="step-icon">✓</div><h3 data-i18n="step3Title">Pilih dengan yakin</h3><p data-i18n="step3Text">Kunjungi penjual melalui tautan yang tersedia dan periksa detail terbaru.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main"><div><a class="brand footer-brand" href="index.html"><span class="brand-mark">A</span><span>Auto<span class="brand-accent">Pilih</span></span></a><p data-i18n="footerTag">Find Better. Choose Smarter.</p></div><div class="footer-links"><a href="about.html" data-i18n="navAbout">Tentang</a><a href="contact.html" data-i18n="navContact">Kontak</a><a href="privacy.html" data-i18n="privacy">Kebijakan Privasi</a><a href="disclosure.html" data-i18n="disclosure">Disclosure Afiliasi</a></div></div>
+    <div class="footer-bottom"><span>© <span id="year"></span> AutoPilih. <span data-i18n="rights">Hak cipta dilindungi.</span></span><span data-i18n="footerNote">Informasi dapat berubah. Periksa detail pada penjual.</span></div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
